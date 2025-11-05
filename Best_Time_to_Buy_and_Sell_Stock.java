@@ -17,7 +17,7 @@ public class Best_Time_to_Buy_and_Sell_Stock {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int[] arr = new int[n];
-        for(int i =0;i<n;i++){0.210
+        for(int i =0;i<n;i++){
             arr[i] = sc.nextInt();  
         }
         int result = maxprofit(arr);
